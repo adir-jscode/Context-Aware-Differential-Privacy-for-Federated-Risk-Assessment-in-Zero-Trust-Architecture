@@ -1,0 +1,449 @@
+{
+  "shape": [
+    257673,
+    46
+  ],
+  "columns": [
+    "id",
+    "dur",
+    "proto",
+    "service",
+    "state",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sttl",
+    "dttl",
+    "sload",
+    "dload",
+    "sloss",
+    "dloss",
+    "sinpkt",
+    "dinpkt",
+    "sjit",
+    "djit",
+    "swin",
+    "stcpb",
+    "dtcpb",
+    "dwin",
+    "tcprtt",
+    "synack",
+    "ackdat",
+    "smean",
+    "dmean",
+    "trans_depth",
+    "response_body_len",
+    "ct_srv_src",
+    "ct_state_ttl",
+    "ct_dst_ltm",
+    "ct_src_dport_ltm",
+    "ct_dst_sport_ltm",
+    "ct_dst_src_ltm",
+    "is_ftp_login",
+    "ct_ftp_cmd",
+    "ct_flw_http_mthd",
+    "ct_src_ltm",
+    "ct_srv_dst",
+    "is_sm_ips_ports",
+    "attack_cat",
+    "label",
+    "partition_origin"
+  ],
+  "missing_values": {},
+  "missing_value_count": 0,
+  "infinite_value_count": 0,
+  "infinite_columns": {},
+  "duplicate_rows": 0,
+  "duplicate_rows_including_origin": 0,
+  "duplicate_ids": 82332,
+  "duplicate_feature_vector_rows": 119701,
+  "mixed_label_duplicate_feature_vector_groups": 414,
+  "mixed_label_duplicate_feature_vector_rows": 1758,
+  "constant_columns": [],
+  "numeric_feature_count": 39,
+  "categorical_features": [
+    "proto",
+    "service",
+    "state"
+  ],
+  "categorical_cardinality": {
+    "proto": 133,
+    "service": 13,
+    "state": 11
+  },
+  "label_distribution": {
+    "0": 93000,
+    "1": 164673
+  },
+  "attack_cat_distribution": {
+    "Normal": 93000,
+    "Generic": 58871,
+    "Exploits": 44525,
+    "Fuzzers": 24246,
+    "DoS": 16353,
+    "Reconnaissance": 13987,
+    "Analysis": 2677,
+    "Backdoor": 2329,
+    "Shellcode": 1511,
+    "Worms": 174
+  },
+  "partition_origin_distribution": {
+    "official_train": 175341,
+    "official_test": 82332
+  },
+  "top_skewed_numeric_features": {
+    "trans_depth": 173.163,
+    "response_body_len": 78.4773,
+    "sbytes": 47.9172,
+    "sloss": 47.1207,
+    "dloss": 46.0863,
+    "dbytes": 44.3402,
+    "spkts": 42.5219,
+    "dpkts": 41.1928,
+    "djit": 37.4964,
+    "dinpkt": 26.9653,
+    "ct_flw_http_mthd": 20.654,
+    "sjit": 16.8645,
+    "synack": 12.2158,
+    "ct_ftp_cmd": 10.408,
+    "is_ftp_login": 10.3907
+  },
+  "data_dictionary": {
+    "id": {
+      "dtype": "int64",
+      "kind": "categorical",
+      "role": "excluded_id",
+      "missing": 0,
+      "unique": 175341
+    },
+    "dur": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 109945
+    },
+    "proto": {
+      "dtype": "object",
+      "kind": "categorical",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 133
+    },
+    "service": {
+      "dtype": "object",
+      "kind": "categorical",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 13
+    },
+    "state": {
+      "dtype": "object",
+      "kind": "categorical",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 11
+    },
+    "spkts": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 646
+    },
+    "dpkts": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 627
+    },
+    "sbytes": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 9382
+    },
+    "dbytes": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 8653
+    },
+    "rate": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 115763
+    },
+    "sttl": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 13
+    },
+    "dttl": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 9
+    },
+    "sload": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 121356
+    },
+    "dload": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 116380
+    },
+    "sloss": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 490
+    },
+    "dloss": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 476
+    },
+    "sinpkt": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 114318
+    },
+    "dinpkt": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 110270
+    },
+    "sjit": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 117101
+    },
+    "djit": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 114861
+    },
+    "swin": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 22
+    },
+    "stcpb": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 114473
+    },
+    "dtcpb": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 114187
+    },
+    "dwin": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 19
+    },
+    "tcprtt": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 63878
+    },
+    "synack": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 57366
+    },
+    "ackdat": {
+      "dtype": "float64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 53248
+    },
+    "smean": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 1377
+    },
+    "dmean": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 1362
+    },
+    "trans_depth": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 14
+    },
+    "response_body_len": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 2819
+    },
+    "ct_srv_src": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 57
+    },
+    "ct_state_ttl": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 7
+    },
+    "ct_dst_ltm": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 52
+    },
+    "ct_src_dport_ltm": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 52
+    },
+    "ct_dst_sport_ltm": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 35
+    },
+    "ct_dst_src_ltm": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 58
+    },
+    "is_ftp_login": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 4
+    },
+    "ct_ftp_cmd": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 4
+    },
+    "ct_flw_http_mthd": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 11
+    },
+    "ct_src_ltm": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 52
+    },
+    "ct_srv_dst": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 57
+    },
+    "is_sm_ips_ports": {
+      "dtype": "int64",
+      "kind": "numeric",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 2
+    },
+    "attack_cat": {
+      "dtype": "object",
+      "kind": "categorical",
+      "role": "excluded_target",
+      "missing": 0,
+      "unique": 10
+    },
+    "label": {
+      "dtype": "int64",
+      "kind": "categorical",
+      "role": "excluded_target",
+      "missing": 0,
+      "unique": 2
+    },
+    "partition_origin": {
+      "dtype": "object",
+      "kind": "categorical",
+      "role": "model_feature",
+      "missing": 0,
+      "unique": 2
+    }
+  },
+  "decisions": {
+    "binary_target": "label",
+    "excluded_from_binary_input": [
+      "id",
+      "attack_cat"
+    ],
+    "label_not_input": true,
+    "attack_cat_is_not_input": true,
+    "duplicate_policy": "Mixed-label exact feature vectors will be excluded; consistent repeated vectors are retained and kept within one group-aware split.",
+    "preprocessing": "Fit median imputation and RobustScaler for numeric features; most-frequent imputation and OneHotEncoder for categoricals.",
+    "split": "70/15/15 group-aware split using exact feature vectors, stratified by per-group majority label."
+  }
+}
